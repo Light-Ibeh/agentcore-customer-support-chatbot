@@ -1,0 +1,34 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# AWS/local credentials
+.aws/
+.env
+.env.*
+credentials
+config
+*.pem
+*.key
+
+# Local/generated testing artifacts
+dynamodb-key.json
+lambda-test-response.json
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local logs
+*.log
+
+# Local AgentCore deployment configuration
+agentcore_config.json

@@ -1,0 +1,11 @@
+{
+  "region": "us-east-1",
+  "gatewayId": "<created-by-setup_gateway.py>",
+  "gatewayArn": "<created-by-setup_gateway.py>",
+  "gatewayTargetId": "<created-by-setup_gateway.py>",
+  "gatewayTargetName": "bugreports",
+  "lambdaFunctionArn": "<created-by-cloudformation-tool.yaml>",
+  "harnessRoleArn": "<created-by-cloudformation-tool.yaml>",
+  "harnessId": "<created-by-create_harness.py>",
+  "harnessArn": "<created-by-create_harness.py>"
+}
